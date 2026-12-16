@@ -1,0 +1,6 @@
+{
+  "name": "Knit Unravel",
+  "description": "Tactile knit-art yarn unraveling puzzle game with Google Play Billing, AdMob monetization, and cloud-synced level progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

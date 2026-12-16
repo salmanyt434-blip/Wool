@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">Knit Unravel</string>
+
+    <!-- Official Google AdMob Test IDs (replace with your AdMob Console IDs for release) -->
+    <string name="admob_app_id">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="admob_interstitial_unit_id">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="admob_rewarded_unit_id">ca-app-pub-3940256099942544/5224354917</string>
+
+    <!-- Navigation & Screens -->
+    <string name="nav_home">Home</string>
+    <string name="nav_play">Play</string>
+    <string name="nav_levels">Levels</string>
+    <string name="nav_shop">Shop</string>
+    <string name="nav_settings">Settings</string>
+    <string name="home_tagline">Unravel cozy knits &amp; ocean crochet reefs</string>
+    <string name="home_play_cta">Play Level %1$d</string>
+
+    <!-- HUD & Gameplay -->
+    <string name="level_label">Level %1$d</string>
+    <string name="stitches_left">%1$d stitches left</string>
+    <string name="awesome_callout">Awesome!</string>
+    <string name="best_callout">Best!</string>
+    <string name="satisfying_callout">SO SATISFYING!</string>
+    <string name="unlock_slot_plus_one">+1</string>
+    <string name="unlock_slot_desc">Watch an ad or spend 150 coins to unlock extra spool slot</string>
+    <string name="booster_shuffle">Shuffle</string>
+    <string name="booster_magnet">Magnet</string>
+    <string name="booster_undo">Clear Slot</string>
+    <string name="watch_ad_coins">+120 Free</string>
+    <string name="level_complete_title">Artwork Unraveled!</string>
+    <string name="level_complete_subtitle">Every stitch wound neatly onto spools</string>
+    <string name="level_failed_title">Spool Dock Full!</string>
+    <string name="level_failed_subtitle">All active spool slots are occupied with no matching outer stitches.</string>
+    <string name="btn_next_level">Next Level</string>
+    <string name="btn_replay">Replay</string>
+    <string name="btn_watch_ad_continue">Watch Ad to Clear 2 Slots</string>
+    <string name="btn_coins_continue">Clear 2 Slots (100)</string>
+    <string name="btn_restart_level">Restart Level</string>
+    <string name="tap_to_unravel_hint">Tap a front-row yarn spool to unravel matching stitches!</string>
+
+    <!-- Gallery / Levels -->
+    <string name="gallery_title">Knit Gallery</string>
+    <string name="gallery_subtitle">Classic tapestries &amp; Ocean Crochet Reefs</string>
+    <string name="ocean_showcase_badge">NEW OCEAN CROCHET STYLE</string>
+    <string name="ocean_tray_hint">Tap a top spool on the reef tray to wind yarn onto the rollers!</string>
+    <string name="locked_level">Complete previous level</string>
+
+    <!-- Shop & Billing -->
+    <string name="shop_title">Yarn Boutique</string>
+    <string name="shop_subtitle">Google Play Billing &amp; Boosters</string>
+    <string name="billing_status_connected">Google Play Billing Connected</string>
+    <string name="billing_status_connecting">Connecting to Google Play…</string>
+    <string name="billing_status_unavailable">Play Store Billing unavailable on this device/emulator. Configure Play Console products to test live purchases.</string>
+    <string name="restore_purchases">Restore Purchases</string>
+    <string name="ad_free_active">Ad-Free Active</string>
+    <string name="watch_ad_reward_title">Free Yarn Coins</string>
+    <string name="watch_ad_reward_desc">Watch a rewarded video ad to earn +120 coins</string>
+    <string name="watch_ad_cta">Watch Ad</string>
+
+    <!-- Settings & Monetization Status -->
+    <string name="settings_title">Game Settings</string>
+    <string name="sound_effects">Tactile Sound Effects</string>
+    <string name="haptic_feedback">Yarn Unravel Haptics</string>
+    <string name="admob_sdk_status">AdMob SDK</string>
+    <string name="billing_sdk_status">Play Billing SDK</string>
+    <string name="privacy_ads_note">Interstitial and Rewarded Video Ads use Google AdMob official test unit IDs in debug builds.</string>
+</resources>
